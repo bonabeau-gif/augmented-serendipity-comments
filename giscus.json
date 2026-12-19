@@ -1,0 +1,4 @@
+{
+  "origins": ["https://augmentedserendipity.com", "https://augmented-serendipity.pages.dev"],
+  "originsRegex": ["https://[a-z0-9-]+\\.augmented-serendipity\\.pages\\.dev", "http://localhost:[0-9]+"]
+}
